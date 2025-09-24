@@ -1,0 +1,4 @@
+﻿Vocal,15,1
+Guitar,10,1
+Piano,20,1
+Solfege,25,2

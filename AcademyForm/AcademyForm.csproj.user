@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AcademyForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CourseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoAcademyForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoCourseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoStudentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoSubjectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoTeacherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StudentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubjectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TeacherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+﻿Desislava,Gudova,17,Kazanlak,2007-10-04,1
+Marinela,Chalakova,16,Qsenovo,2008-03-05,1
+Maq,GudMarinova,25,Plovdiv,2000-02-01,1
+Mitko,Chimshirov,35,Kazanlak,1990-09-16,1

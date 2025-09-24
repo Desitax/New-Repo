@@ -1,0 +1,85 @@
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.deps.json
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.runtimeconfig.json
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.AssemblyReference.cache
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfoInputs.cache
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfo.cs
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\refint\AcademyProject.Core.dll
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.genruntimeconfig.cache
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\ref\AcademyProject.Core.dll
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.dll
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.pdb
+C:\Users\Student16\Downloads\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyP.22AD83F6.Up2Date
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.deps.json
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.runtimeconfig.json
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.dll
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.pdb
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.AssemblyReference.cache
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfoInputs.cache
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfo.cs
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyP.22AD83F6.Up2Date
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\refint\AcademyProject.Core.dll
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.genruntimeconfig.cache
+C:\Users\desis\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\ref\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.deps.json
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.runtimeconfig.json
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.dll
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.pdb
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.AssemblyReference.cache
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfoInputs.cache
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfo.cs
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyP.22AD83F6.Up2Date
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\refint\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.genruntimeconfig.cache
+C:\Users\Student16\Desktop\AcademyProject(1)\AcademyProject(1)\AcademyProject(1)\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\ref\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.deps.json
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.runtimeconfig.json
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.dll
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.pdb
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.AssemblyReference.cache
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfoInputs.cache
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfo.cs
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyP.22AD83F6.Up2Date
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\refint\AcademyProject.Core.dll
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.genruntimeconfig.cache
+C:\Users\Student16\Desktop\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\ref\AcademyProject.Core.dll
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.AssemblyReference.cache
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfoInputs.cache
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.AssemblyInfo.cs
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.deps.json
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.runtimeconfig.json
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.dll
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\bin\Debug\net8.0\AcademyProject.Data.pdb
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyP.22AD83F6.Up2Date
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.dll
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\refint\AcademyProject.Core.dll
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.pdb
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\AcademyProject.Core.genruntimeconfig.cache
+C:\Users\desis\Downloads\AcademyProject 1\AcademyProject\AcademyProject.Core\obj\Debug\net8.0\ref\AcademyProject.Core.dll
